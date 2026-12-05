@@ -399,7 +399,7 @@ def build_page():
               "CYPRUS VOTES TODAY",
               "227,642 VOTERS ELECT A 50 SEAT ASSEMBLY AND LOCAL COUNCILS. "
               "POLLS 08:00 TO 18:00.",
-              "CNA (CYPRUS) - 6 DEC 2026", scene_cyprus)
+              "CNA CYPRUS - 6 DEC 2026", scene_cyprus)
     draw_card(c, xs[2], row_y, ws[2], row_h, "ASIA",
               "TUNNEL FIRE KILLS 26",
               "A TRUCK CAUGHT FIRE IN THE JIKENG TUNNEL. 26 PEOPLE DIED, "
